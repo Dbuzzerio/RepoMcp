@@ -1,0 +1,17 @@
+{
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+},
+"chat.mcp.serverSampling": {
+    "RepoMcp/.vscode/mcp.json: my-mcp-server-574efa05": {
+        "allowedModels": [
+            "copilot/auto",
+            "copilotcli/claude-sonnet-4.6",
+            "copilotcli/gpt-5-mini",
+            "copilot/gpt-5-mini"
+        ]
+    }
+}
+}

@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "azure-apim": {
+      "type": "http",
+      "url": "https://apimngtestmcp.azure-api.net/mcpservertest/mcp",
+      "headers": {
+        "Ocp-Apim-Subscription-Key": "${input:apimKey}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "apimKey",
+      "type": "promptString",
+      "description": "Azure APIM Subscription Key",
+      "password": true
+    }
+  ]
+}
